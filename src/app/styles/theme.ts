@@ -74,7 +74,6 @@ export const theme = {
   },
 
   transitions: {
-    fast: '150ms ease',
     normal: '250ms ease',
     slow: '350ms ease',
   },
