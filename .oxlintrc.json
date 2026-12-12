@@ -1,0 +1,117 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+
+  "plugins": [
+    "eslint",
+    "react",
+    "typescript",
+    "import",
+    "jsx-a11y",
+    "unicorn",
+    "oxc",
+    "nextjs",
+    "vitest"
+  ],
+
+  "env": {
+    "browser": true,
+    "es2022": true
+  },
+
+  "settings": {
+    "react": {
+      "version": "19.3.1"
+    }
+  },
+
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn",
+    "perf": "warn",
+    "pedantic": "off",
+    "style": "off",
+    "restriction": "off",
+    "nursery": "off"
+  },
+
+  "rules": {
+    "no-unused-vars": [
+      "error",
+      {
+        "args": "after-used",
+        "argsIgnorePattern": "^_",
+        "varsIgnorePattern": "^_",
+        "caughtErrorsIgnorePattern": "^_",
+        "ignoreRestSiblings": true
+      }
+    ],
+
+    "no-console": "warn",
+    "no-debugger": "error",
+    "no-alert": "warn",
+    "eqeqeq": "error",
+    "no-var": "error",
+    "prefer-const": "error",
+    "no-duplicate-imports": "error",
+    "no-unreachable": "error",
+    "no-constant-condition": "error",
+    "no-constant-binary-expression": "error",
+    "no-unsafe-finally": "error",
+    "no-fallthrough": "error",
+
+    "typescript/no-explicit-any": "error",
+    "typescript/no-non-null-assertion": "warn",
+    "typescript/consistent-type-imports": "error",
+    "typescript/no-duplicate-type-constituents": "error",
+    "typescript/no-unnecessary-type-assertion": "error",
+    "react/react-in-jsx-scope": "off",
+    "react/rules-of-hooks": "error",
+    "react/exhaustive-deps": "error",
+    "react/jsx-key": "error",
+    "react/jsx-no-target-blank": "error",
+    "react/jsx-no-useless-fragment": "error",
+    "react/no-unknown-property": "error",
+    "react/no-array-index-key": "warn",
+    "react/self-closing-comp": "error",
+    "react/no-unstable-nested-components": "warn",
+
+    "nextjs/no-img-element": "error",
+
+    "import/no-cycle": "error",
+    "import/no-duplicates": "error",
+
+    "unicorn/prefer-includes": "warn",
+    "unicorn/no-array-for-each": "off",
+
+    "vitest/no-focused-tests": "error",
+    "vitest/no-disabled-tests": "error",
+    "vitest/valid-expect": "error",
+    "vitest/no-conditional-expect": "error"
+  },
+
+  "overrides": [
+    {
+      "files": ["**/*.test.ts", "**/*.test.tsx", "**/*.spec.ts", "**/*.spec.tsx"],
+      "rules": {
+        "no-console": "off"
+      }
+    }
+  ],
+
+  "ignorePatterns": [
+    "node_modules/",
+    ".next/",
+    "out/",
+    "dist/",
+    "dist-ssr/",
+    "coverage/",
+    "storybook-static/",
+    "playwright-report/",
+    "test-results/",
+    "blob-report/",
+    "next-env.d.ts",
+    "*.config.ts",
+    "*.config.js",
+    "*.config.mjs"
+  ]
+}

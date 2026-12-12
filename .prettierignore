@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-ssr/
+coverage/
+storybook-static/
+playwright-report/
+test-results/
+blob-report/
+.next/
+out/
+package-lock.json
